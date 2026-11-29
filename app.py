@@ -10,7 +10,7 @@ def get_reply(messege):
     messege = messege.lower()
 
     if "hi" in messege or "hello" in messege:
-        return ("text", "hello!")
+        return ("text", "Hello!")
     elif "i am hungry." in messege:
         return ("text", f"I reccommend you {get_random_food()}.")
     elif messege.startswith("memo:"):
