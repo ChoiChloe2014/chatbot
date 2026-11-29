@@ -9,44 +9,44 @@ st.title("Chat")
 def get_reply(messege):
     messege = messege.lower()
 
-    if "안녕" in messege or "hello" in messege:
-        return ("text", "안녕")
-    elif "오늘 뭐 먹지" in messege:
+    if "hi" in messege or "hello" in messege:
+        return ("text", "hello!")
+    elif "I am hungry." in messege:
         return ("text", get_random_food())
-    elif messege.startswith("메모:"):
+    elif messege.startswith("Memo:"):
         memo = messege[3:].strip()
         return ("text", save_memo(memo))
-    elif "메모 보여줘" in messege:
+    elif "Show Memo" in messege:
         return ("text", get_memo())
-    elif "메모 삭제해" in messege:
+    elif "Delete Memo" in messege:
         return ("text", delete_all_memo())
-    elif "고양이 사진 보내줘" in messege:
+    elif "Cat picture" in messege:
         return ("image", get_cat_image_url())
     else:
-        return ("text", "아직 무슨 말인지 모르겠어.")
+        return ("text", "I don't understand what you are saying.")
     
 def get_random_food():
-    foods = ["떡볶이", "돈까스", "칼국수", "비빔밥", "탕수육", "닭갈비", "초밥", "라면", "불고기", "파스타", "김치찌개"]   
+    foods = ["Hamburger", "Hotdog", "Ramen", "Bibimbap", "Chicken", "Pizza", "Sushi", "Fried Rice", "Bulgogi", "Pasta", "Kimchi-jjigae"]   
     return random.choice(foods)
 
 def save_memo(message):
     st.session_state.memo.append(message)
-    return f"메모 저장해둘게: {message}"
+    return f"I will save your memo: {message}"
 
 def get_memo():
     if len(st.session_state.memo) == 0:
-        return "아직 저장된 메모가 없어."
+        return "There is no saved memo."
     else:
-        return "저장된 메모:" + ",".join(st.session_state.memo) 
+        return "Saved memo:" + ",".join(st.session_state.memo) 
     
 def delete_all_memo():
     st.session_state.memo = []
-    return "전체 메모를 삭제했어."
+    return "I deleted all the memo."
 
 def get_cat_image_url():
     return f"https://cataas.com/cat?time={time.time()}"  
 
-#세션 메시지 저장공간
+#Session storage
 if "chat_log" not in st.session_state:
     st.session_state.chat_log = []
 
@@ -61,7 +61,7 @@ for msg in st.session_state.chat_log:
             st.write(msg["content"])
 
 #chat_input
-user_msg = st.chat_input("메시지를 입력하세요.")   
+user_msg = st.chat_input("Enter message.")   
 
 if user_msg:
     with st.chat_message("user"):
