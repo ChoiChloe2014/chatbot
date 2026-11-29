@@ -14,7 +14,7 @@ def get_reply(messege):
     elif "i am hungry." in messege:
         return ("text", f"I reccommend you {get_random_food()}.")
     elif messege.startswith("memo:"):
-        memo = messege[3:].strip()
+        memo = messege[5:].strip()
         return ("text", save_memo(memo))
     elif "show memo" in messege:
         return ("text", get_memo())
