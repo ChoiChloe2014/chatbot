@@ -11,16 +11,16 @@ def get_reply(messege):
 
     if "hi" in messege or "hello" in messege:
         return ("text", "hello!")
-    elif "I am hungry." in messege:
+    elif "i am hungry." in messege:
         return ("text", get_random_food())
-    elif messege.startswith("Memo:"):
+    elif messege.startswith("memo:"):
         memo = messege[3:].strip()
         return ("text", save_memo(memo))
-    elif "Show Memo" in messege:
+    elif "show memo" in messege:
         return ("text", get_memo())
-    elif "Delete Memo" in messege:
+    elif "delete memo" in messege:
         return ("text", delete_all_memo())
-    elif "Cat picture" in messege:
+    elif "cat picture" in messege:
         return ("image", get_cat_image_url())
     else:
         return ("text", "I don't understand what you are saying.")
