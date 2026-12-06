@@ -1,3 +1,30 @@
-If user ask question, assistant will relpy. Assistant can reply with words or image!
+# CHATBOT
 
-<img width="796" height="895" alt="Screenshot 2026-11-29 at 3 24 57 PM" src="https://github.com/user-attachments/assets/92dda2e5-dd02-4655-a9d6-b0d9c16a2ff4" />
+## 1. About This Project
+
+- This project is a rule-based chatbot, not ai. When you say something to the assistant, the assistant will reply. 
+## 2. Features
+
+- Feature 1: When you type "hi" or "hello", the assistant will also greet you.
+- Feature 2: When you are hungry and say "i am hungry", the assistant will recommend you one delicious food.
+- Feature 3: If you like cats, type "cat picture" and the assistant will send you a cat picture.
+- Feature 4: When you type "memo:" and write anything you want to save, assistant will save it.
+- Feature 5: When you type "delete memo", assistant will delete all of your memo.
+- Feature 6: When you type "show memo", assistant will show you all of your memo.
+
+## 3. Technologies Used
+
+- Language: Python
+- Libraries / Frameworks: Streamlit
+
+## 4. How to Run
+
+1. Download or clone this repository.
+2. Use requirements.txt to install the required libraries.
+3. Run the main program.
+
+```bash
+streamlit run app.py
+```
+
+## 5. Screenshot
