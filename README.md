@@ -28,3 +28,23 @@ streamlit run app.py
 ```
 
 ## 5. Screenshot
+
+
+## 6. Challenges and Solutions
+
+**Challenge:**
+What was difficult? 
+
+**Solution:**
+
+## 7. What I Learned
+
+- I learned how...
+- I improved...
+- I learned that..
+
+## 8. Future Improvements
+
+- [ ] 
+- [ ] 
+- [ ] 
