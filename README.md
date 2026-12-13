@@ -41,6 +41,6 @@ I changed the number of letters for slicing in my code from 3 to 4.
 
 ## 7. What I Learned
 
-- I learned how
-- I improved...
-- I learned that..
+- I learned how to use Streamlit in my code. I also learned that rule-base form can be used to make a chatbot.
+- I improved on my code skills using Streamlit. It makes coding way easier.
+- I learned that even without AI, you can make a chatbot.
