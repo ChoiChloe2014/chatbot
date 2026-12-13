@@ -33,19 +33,15 @@ streamlit run app.py
 
 ## 6. Challenges and Solutions
 
-**Challenge:**
-What was difficult? 
+**Challenge:**  
+Changing everything into English in the program. Especially for the memo part, I used slicing but Korean word `메모:` was 3 letters and the English word was `memo:` 5 letters. 
+So, in Korean version, the word `메모: hello` came out fine, but in English version, the word came out like `memo:hello`, which saved o: and what you type in.
 
-**Solution:**
+**Solution:**  
+I changed the number of letters for slicing in my code from 3 to 4. 
 
 ## 7. What I Learned
 
 - I learned how...
 - I improved...
 - I learned that..
-
-## 8. Future Improvements
-
-- [ ] 
-- [ ] 
-- [ ] 
