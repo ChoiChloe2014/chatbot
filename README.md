@@ -1,7 +1,6 @@
 # 🅲🅷🅰🆃🅱🅾🆃
 
 ## 1. About This Project
-
 - This project is a rule-based chatbot, not ai. When you say something to the assistant, the assistant will reply. 
 ## 2. Features
 
@@ -14,7 +13,7 @@
 
 ## 3. Technologies Used
 
-- Language: Python
+- Language: *Python*
 - Libraries / Frameworks: Streamlit
 
 ## 4. How to Run
@@ -42,6 +41,6 @@ I changed the number of letters for slicing in my code from 3 to 4.
 
 ## 7. What I Learned
 
-- I learned how...
+- I learned how
 - I improved...
 - I learned that..
