@@ -28,7 +28,8 @@ streamlit run app.py
 ```
 
 ## 5. Screenshot
-<img width="800" height="776" alt="chatbot_jy-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/4e8f8a9a-0f31-4a67-ae0e-77a2852b21b8" />
+<img width="800" height="776" alt="chatbot_jy-ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/4e0197cc-8d23-4eca-92b6-b8c27245af6c" />
+
 
 ## 6. Challenges and Solutions
 
