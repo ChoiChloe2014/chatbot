@@ -1,16 +1,16 @@
-# CHATBOT
+# 🅲🅷🅰🆃🅱🅾🆃
 
 ## 1. About This Project
 
 - This project is a rule-based chatbot, not ai. When you say something to the assistant, the assistant will reply. 
 ## 2. Features
 
-- Feature 1: When you type "hi" or "hello", the assistant will also greet you.
-- Feature 2: When you are hungry and say "i am hungry", the assistant will recommend you one delicious food.
-- Feature 3: If you like cats, type "cat picture" and the assistant will send you a cat picture.
-- Feature 4: When you type "memo:" and write anything you want to save, assistant will save it.
-- Feature 5: When you type "delete memo", assistant will delete all of your memo.
-- Feature 6: When you type "show memo", assistant will show you all of your memo.
+- 𝑭𝒆𝒂𝒕𝒖𝒓𝒆 1️⃣: When you type "hi" or "hello", the assistant will also greet you.
+- 𝑭𝒆𝒂𝒕𝒖𝒓𝒆 2️⃣: When you are hungry and say "i am hungry", the assistant will recommend you one delicious food.
+- 𝑭𝒆𝒂𝒕𝒖𝒓𝒆 3️⃣: If you like cats, type "cat picture" and the assistant will send you a cat picture.
+- 𝑭𝒆𝒂𝒕𝒖𝒓𝒆 4️⃣: When you type "memo:" and write anything you want to save, assistant will save it.
+- 𝑭𝒆𝒂𝒕𝒖𝒓𝒆 5️⃣: When you type "delete memo", assistant will delete all of your memo.
+- 𝑭𝒆𝒂𝒕𝒖𝒓𝒆 6️⃣: When you type "show memo", assistant will show you all of your memo.
 
 ## 3. Technologies Used
 
